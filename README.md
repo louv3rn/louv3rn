@@ -7,9 +7,9 @@ I enjoy learning how to manage and configure systems, strengthen infrastructure,
 I’m currently working on some projects, particularly tools that enhance efficiency and strengthen practices in Platform Engineering and Cybersecurity
 
 Fun Facts:
--I love beach surfing
--I don't like coffee
--My favorite shows and anime are Attack on Titan, Game of Thrones, 1883, and Bridgerton
+- I love beach surfing
+- I don't like coffee
+- My favorite shows and anime are Attack on Titan, Game of Thrones, 1883, and Bridgerton
 <!--
 **louv3rn/louv3rn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
